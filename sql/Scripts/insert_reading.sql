@@ -1,0 +1,1 @@
+insert into log (bpm,reading_date,dia,sys,reading_time) values (%s,%s,%s,%s,%s)

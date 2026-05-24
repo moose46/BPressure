@@ -1,3 +1,4 @@
+
 import asyncio                                                      #avoid wait on bluetooth stack stalling the application
 import terminaltables                                               #for pretty selection table for ble devices
 import bleak                                                        #bluetooth low energy package for python

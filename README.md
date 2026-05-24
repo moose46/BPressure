@@ -17,7 +17,7 @@ Cli tool to read records from Omron Bluetooth-LE measurement instruments
 ## Usage
 For the first time pairing process you need to use the -p flag and enable pairing mode by holding the bluetooth button until you see the blinking -P- in the display:
 ```
-python ./omblepy.py -p -d HEM-7322T
+python ./omblepy.py -p -d HEM-7322T  
 ```
 Linux might start python2.X, use the correct command to launch a python3.X interpreter on your machine e.g. `python3`.
 After the first connection the -p flag can be omitted, even when executing omblepy on a different device:
