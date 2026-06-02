@@ -1,1 +1,1 @@
-select count(*) from logs l
+select count(*) from log l

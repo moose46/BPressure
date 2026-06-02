@@ -73,13 +73,14 @@ class Readings:
             self.cur.execute(
                 "insert into log (bpm,reading_date,dia,sys,reading_time) "
                 "values ( %s,%s,%s,%s,%s)",
-                (reading["bpm"], reading["date"], reading["dia"],
-                 reading["sys"], reading["time"]))
-            self.cur.execute(self.query)
+                (reading["bpm"], datetime.strptime(reading["date"], "%d.%m.%Y"),
+                 reading["dia"],
+                 reading["sys"], datetime.strptime(reading["time"], "%H:%M:%S")))
+            # self.cur.execute(self.query)
             self.conn.commit()
         except Exception as e:
-            # print(e)
-            exit(f"{e}\n {self.query}")
+            print(f"{e}{self.query}")
+            self.conn.rollback()
 
 
 # Example usage
